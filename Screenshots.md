@@ -1,88 +1,45 @@
-All taken in demo mode with synthetic station data, in German. The rain radar shows real DWD data.
+All taken in demo mode with synthetic station data, in the evening, so the sky is dark. The rain radar shows real DWD data.
 
-The dashboard has two designs for the same data. You choose which one visitors see on the admin page, under Erscheinungsbild/Appearance.
+The dashboard speaks English and German. Each visitor picks a language under Settings; without a choice, the browser's language decides. These screenshots are in English, apart from one of the Now screen in German.
 
-- [Klassisch/Classic](#klassischclassic)
-- [Himmel](#himmel)
+**Now:** the last 24 hours as a landscape whose ridge is the temperature, under a sky that follows the sun. Rain and lightning appear where and when they happened. Dragging across it moves through the day.
 
-## Klassisch/Classic
+![Now screen at night: a large temperature reading over a dark ridge line of the last 24 hours, with rain showers, lightning marks and a row of current readings below](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/now.png)
 
-The default: a card dashboard, in German and English.
+**History:** a chart per measurement for a day, week, month or year, with the lowest, average and highest value, today's figures, the sensor behind them, all-time records and CSV export.
 
-**Übersicht/Overview:** current conditions, the 5-day forecast and one card per sensor.
+![History screen with a week of temperature as a line chart, measurement and range pickers, the lowest, average and highest value and a Save as CSV button](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/history.png)
 
-![Overview screen showing an alert banner, the outdoor temperature, a 5-day forecast and cards for wind, rain, lightning, pressure, humidity, sun and moon](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/overview.png)
+**Forecast:** the next three days hour by hour, then each day in three-hour steps.
 
-**Verlauf/History:** a week of temperature, with the all-time records below.
+![Forecast screen with a three-day temperature landscape under a day and night sky, weather symbols and chance-of-rain bars](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/forecast.png)
 
-![History screen with a temperature chart for one week, metric and range pickers, a CSV export button and a table of records](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/history.png)
+**Rain radar:** DWD radar on a map of Germany, centred on the station's approximate location, with the two-hour loop controls.
 
-**Details:** one measurement in depth.
+![Rain radar screen showing rain over a dark map around Frankfurt with distance rings, city labels, a play button, a time slider and a rain-rate legend](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/radar.png)
 
-![Details screen for temperature with a 24-hour chart, today's values, records and sensor info](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/details.png)
+**Alerts:** the current state of each alert rule and what has triggered so far.
 
-**Regenradar/Rain radar:** DWD radar on a map of Germany, with the two-hour loop controls.
+![Alerts screen with an active thunderstorm alert highlighted in yellow, four quiet rules below it and the alert history](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/alerts.png)
 
-![Rain radar screen showing rain over a map of Germany with city labels, a play button, a time slider and a rain-rate legend](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/radar.png)
+**Settings:** language and units, chosen per visitor and stored in their browser.
 
-**Warnungen/Alerts:** the current state of each alert rule and the history.
+![Settings screen with pickers for language, temperature, wind speed, pressure and rain units](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/settings.png)
 
-![Alerts screen listing five alert rules, one of them active, next to the alert history](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/alerts.png)
+**Manage station (admin page):** the top of the page behind the admin login, with the data source and forecast sections.
 
-**Einstellungen/Settings:** units and language, chosen per visitor.
+![Manage station page with a demo-data notice, the data source section with Home Assistant address and token, the forecast section and a save button](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/admin.png)
 
-![Settings screen with pickers for temperature, wind speed, pressure and rain units and the interface language](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/settings.png)
+**In German:** the Now screen for a visitor who chose Deutsch.
 
-**Admin page:** the top of the settings page behind the admin login, with the design switch under Erscheinungsbild.
-
-![Admin settings page with cards for two-factor authentication, appearance with the choice between Klassisch and Himmel, Home Assistant and forecast](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/admin.png)
+![The Now screen with German text: Jetzt, the temperature and a sentence about the weather in German, with the readings below](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/now-de.png)
 
 **On a phone:**
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/overview-phone.png" width="300" alt="Overview screen on a phone, showing an alert banner, the outdoor temperature and the 5-day forecast">
-  &nbsp;&nbsp;
-  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/classic/radar-phone.png" width="300" alt="Rain radar screen on a phone, showing rain over a map of Germany with the loop controls below">
-</p>
-
-## Himmel
-
-Draws the last 24 hours as a landscape whose ridge is the temperature, under a sky that follows the sun. German only. These were taken in the evening, so the sky is dark.
-
-**Jetzt (now):** the last 24 hours as a landscape. Dragging across it moves through the day.
-
-![Jetzt screen at night: a large temperature reading over a dark ridge line of the last 24 hours, with lightning marks, a lightning alert and a row of current measurements below](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/now.png)
-
-**Verlauf (history):** a chart per measurement for day, week, month or year, with today's values, sensor info and records.
-
-![Verlauf screen with a temperature line chart for one day, measurement and range pickers, a CSV button, today's values, sensor info and a table of records](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/history.png)
-
-**Vorhersage (forecast):** the next three days hour by hour, then day by day.
-
-![Vorhersage screen with a three-day temperature landscape under a day and night sky, weather symbols, rain-risk bars and a list of five days](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/forecast.png)
-
-**Regenradar (rain radar):** DWD radar on a map of Germany, with the two-hour loop controls.
-
-![Regenradar screen showing rain over a dark map of Germany with city labels, a play button, a time slider and a rain-rate legend](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/radar.png)
-
-**Warnungen (alerts):** the current state of each alert rule and the history.
-
-![Warnungen screen listing the alert rules and the alert history](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/alerts.png)
-
-**Einstellungen (settings):** units, chosen per visitor.
-
-![Einstellungen screen with pickers for temperature, wind speed, pressure and rain units](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/settings.png)
-
-**Station verwalten (admin page):** the top of the page behind the admin login, with the design switch under Erscheinungsbild.
-
-![Station verwalten page with the appearance section and its choice of design, followed by the Home Assistant section and a save button](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/admin.png)
-
-**On a phone:**
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/phone-now.png" width="260" alt="Jetzt screen on a phone">
+  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/phone-now.png" width="260" alt="Now screen on a phone">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/phone-forecast.png" width="260" alt="Vorhersage screen on a phone, showing the hourly temperature landscape">
+  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/phone-forecast.png" width="260" alt="Forecast screen on a phone, showing the next hour and the hourly temperature curve with chance-of-rain bars">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/himmel/phone-radar.png" width="260" alt="Regenradar screen on a phone, showing rain over a map of Germany with the loop controls below">
+  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/phone-radar.png" width="260" alt="Rain radar screen on a phone, showing rain over a map with the loop controls below">
 </p>

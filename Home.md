@@ -1,7 +1,7 @@
-A public web dashboard for a personal weather station whose data lives in Home Assistant.
+A public web dashboard for a personal weather station, with its data from Home Assistant or directly from an Ecowitt gateway.
 
-- **[Screenshots](Screenshots):** every screen of both designs, on a desktop and on a phone.
+- **[Screenshots](Screenshots):** every screen, on a desktop and on a phone.
 - **[README](https://github.com/0xvisualiris/ecowitt-weather-dashboard#readme):** what it does, requirements, installation and configuration.
 - **[Releases](https://github.com/0xvisualiris/ecowitt-weather-dashboard/releases):** versions and upgrade notes.
 
-The dashboard comes with two designs for the same data, **Klassisch/Classic** and **Himmel**. You choose which one visitors see on the admin page, under Erscheinungsbild/Appearance.
+The dashboard draws the last 24 hours as a landscape under a sky that follows the sun. It speaks English and German; each visitor picks a language under Settings.
