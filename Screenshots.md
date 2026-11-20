@@ -14,9 +14,9 @@ The dashboard speaks English and German. Each visitor picks a language under Set
 
 ![Forecast screen with a three-day temperature landscape under a day and night sky, weather symbols and chance-of-rain bars](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/forecast.png)
 
-**Rain radar:** DWD radar on a map of Germany, centred on the station's approximate location, with the two-hour loop controls.
+**Rain radar:** DWD radar on a map of Germany, centred on the station's approximate location. The loop plays the last two hours and DWD's forecast for the next two; here it shows a forecast frame 45 minutes ahead, and the line beside the map says how long the rain is expected to last. When new radar data arrives while you look at another moment, a "New radar data" button appears at the top right.
 
-![Rain radar screen showing rain over a dark map around Frankfurt with distance rings, city labels, a play button, a time slider and a rain-rate legend](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/radar.png)
+![Rain radar screen on a forecast frame 45 minutes ahead: rain over a map around Frankfurt with distance rings and a Forecast badge, a play button, the time slider past Now with -120 min, Now and +110 min marks, a rain-rate legend and the expected rain near Frankfurt](https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/radar.png)
 
 **Alerts:** the current state of each alert rule and what has triggered so far.
 
@@ -41,5 +41,5 @@ The dashboard speaks English and German. Each visitor picks a language under Set
   &nbsp;
   <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/phone-forecast.png" width="260" alt="Forecast screen on a phone, showing the next hour and the hourly temperature curve with chance-of-rain bars">
   &nbsp;
-  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/phone-radar.png" width="260" alt="Rain radar screen on a phone, showing rain over a map with the loop controls below">
+  <img src="https://raw.githubusercontent.com/wiki/0xvisualiris/ecowitt-weather-dashboard/images/phone-radar.png" width="260" alt="Rain radar screen on a phone on a forecast frame 45 minutes ahead, with the Forecast badge on the map and the loop controls below">
 </p>
